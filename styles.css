@@ -81,3 +81,13 @@ h1, h2, h3, h4, p{
 #gift-img-cheers:hover {
   background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHJrY3E3OHpzemViZGk4NHRxd2Zxemt3dWFhY3dxcG5nbjkxeGM4MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yziuK6WtDFMly/giphy.gif");
 }
+
+#footer {
+  margin: 30px auto 20px;
+  width: 400px;
+  font-style: italic;
+}
+
+a {
+  color: inherit;
+}
